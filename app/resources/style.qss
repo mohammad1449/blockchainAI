@@ -1,0 +1,71 @@
+QMainWindow{
+    background:#202123;
+}
+
+QWidget{
+    background:#202123;
+    color:white;
+    font-size:14px;
+    font-family:Segoe UI;
+}
+
+#sidebarTitle{
+    font-size:24px;
+    font-weight:bold;
+    padding:15px;
+}
+
+QPushButton{
+
+    background:#2b2d31;
+
+    border:none;
+
+    border-radius:12px;
+
+    padding:12px;
+
+    text-align:left;
+
+}
+
+QPushButton:hover{
+
+    background:#3b3d43;
+
+}
+
+QPushButton:pressed{
+
+    background:#4a4d54;
+
+}
+
+QLineEdit{
+    background:#2b2d31;
+    border:none;
+    border-radius:14px;
+    padding:14px;
+    color:white;
+    font-size:15px;
+}
+
+QLineEdit:focus{
+    border:2px solid #10A37F;
+}
+
+QPushButton{
+    min-height:42px;
+}
+
+#userBubble{
+    background:#10A37F;
+    border-radius:14px;
+    padding:10px;
+}
+
+#aiBubble{
+    background:#343541;
+    border-radius:14px;
+    padding:10px;
+}
